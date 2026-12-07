@@ -1,5 +1,5 @@
 {% set name = "cylc-uiserver" %}
-{% set version = "1.10.2" %}
+{% set version = "1.11.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: acee5bdb9ccb78fd190ea160dbfbf6b8b6d64e76dc3680132147b06ac1f36c64
+  sha256: 2e8fa9f48fe9549a86a8bbc1540dd52cf9d4671aaff2195efd2bc8e7f185ca95
 
 build:
   number: 0
